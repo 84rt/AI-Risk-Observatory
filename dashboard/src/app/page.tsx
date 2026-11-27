@@ -124,6 +124,15 @@ export default function HomePage() {
               >
                 Explore Data
               </Link>
+              <a
+                href="https://arxiv.org/pdf/2610.02281v1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded border border-border bg-white px-6 py-3 text-sm font-bold uppercase tracking-widest text-primary transition-colors hover:bg-secondary"
+              >
+                Read the Paper (PDF)
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
         </div>
